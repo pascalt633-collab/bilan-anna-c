@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta name="description" content="Document confidentiel">
+    <title>Bilan d'Orientation - Anna CARRARE | Pascal Tamin Coaching</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF6B4A;
+            --primary-light: #FF8C69;
+            --primary-bg: #FFF5F2;
+            --secondary: #3B82F6;
+            --secondary-light: #60A5FA;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --bg: #ffffff;
+            --bg-alt: #f8fafc;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg-alt);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg);
+            box-shadow: 0 0 60px rgba(0,0,0,0.1);
+        }
+        
+        /* BANDEAU OFFICIEL */
+        .official-banner {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: white;
+            padding: 12px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+        }
+        
+        .official-banner .doc-ref {
+            font-family: 'Courier New', monospace;
+            background: rgba(255,255,255,0.15);
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+        
+        .official-banner .confidential {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .official-banner .confidential::before {
+            content: '🔒';
+        }
+        
+        /* HEADER PRINCIPAL */
+        .main-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .main-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--warning) 50%, var(--success) 100%);
+        }
+        
+        .brand {
+            margin-bottom: 30px;
+        }
+        
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        
+        .brand-tagline {
+            font-size: 13px;
+            opacity: 0.9;
+            letter-spacing: 0.5px;
+        }
+        
+        .main-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .main-header .subtitle {
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        
+        .main-header .profile-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            margin-top: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .main-header .date-info {
+            font-size: 12px;
+            margin-top: 20px;
+            opacity: 0.85;
+        }
+        
+        /* NAVIGATION RAPIDE */
+        .quick-nav {
+            background: var(--bg-alt);
+            padding: 20px 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .quick-nav-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+        
+        .quick-nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .quick-nav-links a {
+            font-size: 13px;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 6px 14px;
+            background: white;
+            border-radius: 20px;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s;
+        }
+        
+        .quick-nav-links a:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        /* CONTENU PRINCIPAL */
+        .content {
+            padding: 40px;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: var(--primary);
+            margin: 50px 0 25px 0;
+            padding-bottom: 12px;
+            border-bottom: 3px solid var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .section-title:first-child {
+            margin-top: 0;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: var(--primary-light);
+            margin: 30px 0 15px 0;
+            font-weight: 600;
+        }
+        
+        /* TABLEAUX */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .info-table th {
+            background: var(--primary);
+            color: white;
+            padding: 14px 18px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .info-table td {
+            padding: 12px 18px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        
+        .info-table tr:nth-child(even) {
+            background: var(--bg-alt);
+        }
+        
+        .info-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        /* RIASEC */
+        .riasec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        
+        .riasec-table th {
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .riasec-table td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            background: white;
+        }
+        
+        .riasec-table tr.highlight td {
+            background: linear-gradient(135deg, #FFE8E3 0%, #FFF5F2 100%);
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .dominant-profile {
+            text-align: center;
+            background: linear-gradient(135deg, #FFE8E3 0%, #FFF5F2 100%);
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+            border: 2px solid var(--primary);
+        }
+        
+        .dominant-profile h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        
+        /* BOXES */
+        .info-box {
+            background: var(--primary-bg);
+            border-left: 4px solid var(--primary);
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .profile-description {
+            background: #F0F9FF;
+            border-left: 4px solid var(--secondary);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .profile-description h3 {
+            color: #1E40AF;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        
+        .alert-box {
+            background: #FFFBEB;
+            border-left: 4px solid var(--warning);
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .alert-box .title {
+            color: #B45309;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        
+        .highlight-box {
+            background: #ECFDF5;
+            border-left: 4px solid var(--success);
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .warning-box {
+            background: #FFF7ED;
+            border-left: 4px solid #F97316;
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        /* GRILLES */
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        @media (max-width: 700px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .profile-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border-left: 4px solid var(--success);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .profile-card h4 {
+            color: #065F46;
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .profile-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .profile-card li {
+            padding: 6px 0;
+            padding-left: 24px;
+            position: relative;
+            font-size: 14px;
+        }
+        
+        .profile-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+        }
+        
+        /* CARTES MÉTIERS */
+        .metier-card {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        
+        .metier-card.prioritaire {
+            border-color: var(--primary);
+            border-width: 3px;
+            background: linear-gradient(135deg, #FFFAF8 0%, #FFF5F2 100%);
+        }
+        
+        .metier-card.secondaire {
+            border-color: var(--warning);
+            background: linear-gradient(135deg, #FFFDF7 0%, #FFFBEB 100%);
+        }
+        
+        .metier-card.exploration {
+            border-color: var(--secondary);
+            background: linear-gradient(135deg, #F8FAFF 0%, #F0F9FF 100%);
+        }
+        
+        .metier-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .metier-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text);
+        }
+        
+        .coherence-badge {
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 13px;
+        }
+        
+        .coherence-haute {
+            background: var(--success);
+            color: white;
+        }
+        
+        .coherence-moyenne {
+            background: var(--warning);
+            color: white;
+        }
+        
+        .metier-section {
+            margin: 25px 0;
+        }
+        
+        .metier-section h4 {
+            color: var(--primary);
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .metier-section p, .metier-section ul {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        .metier-section ul {
+            margin-left: 20px;
+        }
+        
+        .metier-section li {
+            margin: 8px 0;
+        }
+        
+        .lieux-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .lieux-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .lieu-item {
+            background: white;
+            padding: 15px 18px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            font-size: 14px;
+        }
+        
+        .lieu-item strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .conseil-pascal {
+            background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+            border: 2px solid #6366F1;
+            padding: 25px 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .conseil-pascal h3 {
+            color: #4338CA;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .conseil-pascal p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        .formation-resume {
+            background: #F8FAFC;
+            padding: 20px 25px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .formation-resume h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        /* SECTEURS */
+        .secteur-item {
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .secteur-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 16px 22px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        
+        .secteur-content {
+            padding: 20px 22px;
+            background: #FAFAFA;
+        }
+        
+        .metier-mini {
+            background: white;
+            padding: 18px 20px;
+            border-radius: 10px;
+            margin: 12px 0;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        
+        .metier-mini h5 {
+            color: var(--text);
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+        
+        .metier-mini p {
+            font-size: 13px;
+            color: var(--text-light);
+            margin: 6px 0;
+            line-height: 1.6;
+        }
+        
+        .metier-mini a {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        
+        .metier-mini a:hover {
+            text-decoration: underline;
+        }
+        
+        /* TIMELINE */
+        .timeline {
+            background: white;
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+            border: 2px solid var(--primary);
+        }
+        
+        .timeline-item {
+            padding: 18px 0;
+            border-left: 3px solid var(--primary);
+            padding-left: 25px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 22px;
+            width: 12px;
+            height: 12px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+        
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .timeline-date {
+            font-weight: 700;
+            color: #B91C1C;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        
+        .timeline-item ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 14px;
+        }
+        
+        .timeline-item li {
+            margin: 6px 0;
+        }
+        
+        /* TABLEAUX JPO */
+        .jpo-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 13px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .jpo-table th {
+            background: var(--success);
+            color: white;
+            padding: 14px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .jpo-table td {
+            padding: 12px 14px;
+            border-bottom: 1px solid #f1f5f9;
+            background: white;
+        }
+        
+        .jpo-table tr.confirme td {
+            background: #ECFDF5;
+        }
+        
+        .jpo-table tr.a-confirmer td {
+            background: #FFFBEB;
+        }
+        
+        .jpo-table a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+        
+        .jpo-table a:hover {
+            text-decoration: underline;
+        }
+        
+        /* NEURO BOX */
+        .neuro-box {
+            background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+            border: 3px solid #6366F1;
+            padding: 35px;
+            border-radius: 20px;
+            margin: 50px 0;
+        }
+        
+        .neuro-box h2 {
+            font-family: 'Playfair Display', serif;
+            color: #4338CA;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+        
+        .neuro-box h3 {
+            color: #4338CA;
+            font-size: 20px;
+            margin: 25px 0 15px 0;
+        }
+        
+        .neuro-subsection {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border-left: 5px solid #6366F1;
+        }
+        
+        .neuro-subsection h4 {
+            margin-bottom: 12px;
+            font-size: 17px;
+        }
+        
+        .neuro-subsection ul {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-left: 20px;
+        }
+        
+        .neuro-subsection li {
+            margin: 8px 0;
+        }
+        
+        .technique-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 25px 0;
+        }
+        
+        @media (max-width: 800px) {
+            .technique-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .technique-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border-top: 4px solid #6366F1;
+        }
+        
+        .technique-card h5 {
+            color: #4338CA;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+        
+        .technique-card p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--text-light);
+        }
+        
+        /* FOOTER */
+        .main-footer {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .main-footer h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        
+        .main-footer p {
+            font-size: 15px;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .footer-signature {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        .footer-signature .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .footer-signature .credentials {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+        
+        /* BANDEAU BAS */
+        .bottom-banner {
+            background: #1e293b;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+            font-size: 11px;
+        }
+        
+        .bottom-banner a {
+            color: #94a3b8;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .content {
+                padding: 25px 20px;
+            }
+            
+            .main-header {
+                padding: 35px 25px;
+            }
+            
+            .main-header h1 {
+                font-size: 28px;
+            }
+            
+            .section-title {
+                font-size: 22px;
+            }
+            
+            .metier-title {
+                font-size: 20px;
+            }
+            
+            .official-banner {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+            
+            .neuro-box {
+                padding: 25px 20px;
+            }
+        }
+        
+        /* PRINT */
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+            
+            .quick-nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- BANDEAU OFFICIEL -->
+<div class="official-banner">
+    <div class="doc-ref">Réf. DOC-2025-AC-001</div>
+    <div class="confidential">Document confidentiel • Usage personnel</div>
+    <div>Généré le 01/12/2025</div>
+</div>
+
+<!-- HEADER PRINCIPAL -->
+<header class="main-header">
+    <div class="brand">
+        <div class="brand-name">PASCAL TAMIN</div>
+        <div class="brand-tagline">Coach d'Orientation</div>
+    </div>
+    
+    <h1>📊 Bilan d'Orientation Personnalisé</h1>
+    <div class="subtitle">Anna CARRARE • 17 ans • Terminale</div>
+    <div class="profile-badge">Profil SOCIAL-CONVENTIONNEL (S-C)</div>
+    <div class="date-info">Version adaptée suite à l'entretien du 01/12/2025</div>
+</header>
+
+<!-- NAVIGATION RAPIDE -->
+<nav class="quick-nav">
+    <div class="quick-nav-title">Accès rapide</div>
+    <div class="quick-nav-links">
+        <a href="#profil">Profil RIASEC</a>
+        <a href="#personnalite">Personnalité</a>
+        <a href="#metiers">Métiers</a>
+        <a href="#secteurs">Secteurs</a>
+        <a href="#parcoursup">Parcoursup 2026</a>
+        <a href="#neuro">Éclairage neuro</a>
+    </div>
+</nav>
+
+<!-- CONTENU PRINCIPAL -->
+<main class="content">
+
+<!-- INFORMATIONS PERSONNELLES -->
+<h1 class="section-title" id="infos">📋 Informations personnelles</h1>
+
+<table class="info-table">
+    <tr>
+        <th>Information</th>
+        <th>Détails</th>
+    </tr>
+    <tr>
+        <td><strong>Prénom</strong></td>
+        <td>Anna</td>
+    </tr>
+    <tr>
+        <td><strong>Nom</strong></td>
+        <td>CARRARE</td>
+    </tr>
+    <tr>
+        <td><strong>Âge</strong></td>
+        <td>17 ans</td>
+    </tr>
+    <tr>
+        <td><strong>Classe</strong></td>
+        <td>Terminale générale</td>
+    </tr>
+    <tr>
+        <td><strong>Spécialités</strong></td>
+        <td>SES, LLCER (Langues, Littératures et Cultures Étrangères et Régionales)</td>
+    </tr>
+    <tr>
+        <td><strong>Matières préférées</strong></td>
+        <td>Anglais</td>
+    </tr>
+    <tr>
+        <td><strong>Moyenne générale</strong></td>
+        <td>12-14/20</td>
+    </tr>
+    <tr>
+        <td><strong>Date du test</strong></td>
+        <td>23/11/2025</td>
+    </tr>
+</table>
+
+<!-- PROFIL RIASEC -->
+<h1 class="section-title" id="profil">🎯 Ton profil RIASEC</h1>
+
+<div class="dominant-profile">
+    <h2>🎯 Profil dominant : SOCIAL (S)</h2>
+    <p style="font-size: 18px; margin-top: 10px;">
+        Avec un score de <strong>25 points</strong>, tu as un profil clairement orienté vers l'humain, l'aide et la relation.
+    </p>
+</div>
+
+<h2 class="subsection-title">📊 Scores détaillés</h2>
+
+<table class="riasec-table">
+    <tr>
+        <th>Type</th>
+        <th>Description</th>
+        <th>Score</th>
+    </tr>
+    <tr>
+        <td><strong>🔧 Réaliste (R)</strong></td>
+        <td>Activités concrètes, manuelles, techniques</td>
+        <td>14</td>
+    </tr>
+    <tr>
+        <td><strong>🔬 Investigateur (I)</strong></td>
+        <td>Recherche, analyse, réflexion</td>
+        <td>13</td>
+    </tr>
+    <tr>
+        <td><strong>🎨 Artistique (A)</strong></td>
+        <td>Créativité, expression, esthétique</td>
+        <td>17</td>
+    </tr>
+    <tr class="highlight">
+        <td><strong>👥 Social (S)</strong></td>
+        <td>Aider, enseigner, soigner, conseiller</td>
+        <td><strong>25</strong></td>
+    </tr>
+    <tr>
+        <td><strong>💼 Entreprenant (E)</strong></td>
+        <td>Convaincre, diriger, influencer</td>
+        <td>17</td>
+    </tr>
+    <tr>
+        <td><strong>📋 Conventionnel (C)</strong></td>
+        <td>Organiser, classer, gérer, structurer</td>
+        <td>18</td>
+    </tr>
+</table>
+
+<div class="info-box">
+    <p><strong>📈 Analyse :</strong> Ton profil dominant est <strong>SOCIAL</strong> (25 points), suivi de près par <strong>CONVENTIONNEL</strong> (18 points), <strong>ARTISTIQUE</strong> (17 points) et <strong>ENTREPRENANT</strong> (17 points). Cette combinaison S-C-A-E révèle une personnalité altruiste, structurée, sensible et capable de prendre des initiatives.</p>
+</div>
+
+<!-- PORTRAIT DE PERSONNALITÉ -->
+<h1 class="section-title" id="personnalite">💡 Portrait de personnalité</h1>
+
+<div class="profile-description">
+    <h3>🎯 Le profil SOCIAL-CONVENTIONNEL : L'aidant(e) structuré(e)</h3>
+    <p style="font-size: 16px; line-height: 1.8;">
+        Anna, tu es une personne <strong>altruiste et chaleureuse</strong> qui trouve son épanouissement dans l'aide aux autres et la création de liens sociaux. Ta dimension <strong>Conventionnelle</strong> (18 points) apporte une touche de structure et d'organisation à ton empathie naturelle. Tu aimes que les choses soient claires, cadrées, sécurisantes.
+    </p>
+    <p style="font-size: 16px; line-height: 1.8; margin-top: 15px;">
+        Tes dimensions <strong>Artistique</strong> (17 points) et <strong>Entreprenante</strong> (17 points) te donnent une sensibilité créative et une capacité à prendre des initiatives pour aider concrètement les personnes qui t'entourent.
+    </p>
+</div>
+
+<h2 class="subsection-title">🌟 Tes forces principales</h2>
+
+<div class="profile-grid">
+    <div class="profile-card">
+        <h4>💕 Empathie et écoute</h4>
+        <ul>
+            <li>Tu sais te mettre à la place des autres</li>
+            <li>Tu écoutes vraiment et sans jugement</li>
+            <li>Tu perçois les émotions et les besoins</li>
+            <li>Tu crées un climat de confiance</li>
+        </ul>
+    </div>
+    
+    <div class="profile-card">
+        <h4>📋 Organisation et méthode</h4>
+        <ul>
+            <li>Tu aimes les choses structurées</li>
+            <li>Tu as besoin de cadres clairs</li>
+            <li>Tu es rassurée par la stabilité</li>
+            <li>Tu respectes les protocoles</li>
+        </ul>
+    </div>
+    
+    <div class="profile-card">
+        <h4>🎨 Sensibilité et créativité</h4>
+        <ul>
+            <li>Tu es sensible à l'esthétique</li>
+            <li>Tu apprécies la danse contemporaine</li>
+            <li>Tu es attentive aux détails</li>
+            <li>Tu as une dimension artistique</li>
+        </ul>
+    </div>
+    
+    <div class="profile-card">
+        <h4>💪 Initiative et action</h4>
+        <ul>
+            <li>Tu sais prendre des décisions</li>
+            <li>Tu n'as pas peur de t'engager</li>
+            <li>Tu aimes travailler en équipe</li>
+            <li>Tu cherches à avoir un impact concret</li>
+        </ul>
+    </div>
+</div>
+
+<!-- FONCTIONNEMENT -->
+<h1 class="section-title">🧠 Ton fonctionnement</h1>
+
+<h2 class="subsection-title">📚 Style d'apprentissage</h2>
+
+<div class="profile-description">
+    <h3>Comment tu apprends le mieux :</h3>
+    <p style="font-size: 16px; line-height: 1.8;">
+        <strong>✓ En lien avec l'humain :</strong> Tu apprends mieux quand tu comprends l'utilité sociale de ce que tu étudies. Les cours d'anglais te plaisent car ils permettent de communiquer avec les autres.<br><br>
+        
+        <strong>✓ Avec des cadres clairs :</strong> Tu as besoin de consignes précises, de méthodologie structurée, de savoir où tu vas. L'incertitude te stresse.<br><br>
+        
+        <strong>✓ Par l'échange et le partage :</strong> Travailler en groupe, échanger avec tes camarades, discuter avec ton prof... c'est là que tu es le plus efficace.<br><br>
+        
+        <strong>✓ Avec du sens :</strong> Si tu ne vois pas l'intérêt ou le but, tu peines à t'investir. Tu as besoin de comprendre "pourquoi" avant de t'impliquer.
+    </p>
+</div>
+
+<h2 class="subsection-title">🏢 Environnements favorables</h2>
+
+<div class="profile-grid">
+    <div class="profile-card">
+        <h4>✅ Tu t'épanouis quand :</h4>
+        <ul>
+            <li>Tu travailles avec et pour les autres</li>
+            <li>Tu as un cadre sécurisant</li>
+            <li>Tu vois l'impact de ton action</li>
+            <li>Tu as des missions claires</li>
+            <li>Tu peux utiliser ta sensibilité</li>
+        </ul>
+    </div>
+    
+    <div class="profile-card">
+        <h4>⚠️ Tu peines quand :</h4>
+        <ul>
+            <li>Tu es isolée trop longtemps</li>
+            <li>Tout est flou et incertain</li>
+            <li>Il n'y a pas d'humain au cœur</li>
+            <li>Tu ne vois pas le sens</li>
+            <li>L'environnement est trop rigide</li>
+        </ul>
+    </div>
+</div>
+
+<div class="alert-box">
+    <div class="title">💡 Conseil de Pascal</div>
+    <p style="font-size: 15px; line-height: 1.8;">
+        Anna, ton sentiment actuel de te sentir "perdue" est tout à fait normal en Terminale. Tu as un profil <strong>très cohérent</strong> : Social dominant + organisation + sensibilité. Tes aspirations (psychologie, psychomotricité, tourisme) sont <strong>toutes alignées</strong> avec ton profil S-C-A-E. Ce n'est pas toi qui es perdue, c'est juste que tu dois <strong>choisir entre plusieurs voies qui te correspondent toutes</strong>. Et ça, on va le faire ensemble dans ce bilan !
+    </p>
+</div>
+
+<!-- ASPIRATIONS -->
+<h1 class="section-title">🎯 Tes aspirations professionnelles</h1>
+
+<h2 class="subsection-title">💼 Métiers envisagés</h2>
+
+<div class="info-box">
+    <p style="font-size: 16px; margin-bottom: 10px;"><strong>Tu as mentionné :</strong></p>
+    <ul style="font-size: 16px; line-height: 2; margin-left: 20px;">
+        <li>🧠 <strong>Psychologue</strong> → Parfaitement aligné avec ton profil S-A-I</li>
+        <li>🤸 <strong>Psychomotricienne</strong> → Excellent choix pour S-C-A (corps + relation + structure)</li>
+        <li>🗺️ <strong>Métiers du tourisme</strong> → Cohérent avec S-E-C (accueil + initiative + organisation)</li>
+    </ul>
+</div>
+
+<h2 class="subsection-title">🎓 Formations envisagées</h2>
+
+<table class="info-table">
+    <tr>
+        <th>Formation</th>
+        <th>Cohérence avec ton profil</th>
+    </tr>
+    <tr>
+        <td><strong>Fac de psychologie</strong></td>
+        <td>✅ Excellent - S dominant + intérêt pour l'humain</td>
+    </tr>
+    <tr>
+        <td><strong>École de psychomotricité</strong></td>
+        <td>✅ Parfait - S + A + pratique corporelle (danse)</td>
+    </tr>
+    <tr>
+        <td><strong>BTS Tourisme</strong></td>
+        <td>✅ Cohérent - S + E + C (accueil + organisation)</td>
+    </tr>
+</table>
+
+<h2 class="subsection-title">🎨 Tes passions et centres d'intérêt</h2>
+
+<div class="profile-grid">
+    <div class="profile-card">
+        <h4>🩰 Danse contemporaine</h4>
+        <p style="font-size: 14px;">Expression corporelle, créativité, sensibilité artistique - <strong>cohérent avec ton A=17</strong></p>
+    </div>
+    
+    <div class="profile-card">
+        <h4>🏃 Sport en loisir</h4>
+        <p style="font-size: 14px;">Lien corps-esprit, bien-être, mouvement - <strong>parfait pour psychomotricité</strong></p>
+    </div>
+    
+    <div class="profile-card">
+        <h4>📚 Lecture</h4>
+        <p style="font-size: 14px;">Culture, réflexion, imaginaire - <strong>nourrit ton profil I et A</strong></p>
+    </div>
+    
+    <div class="profile-card">
+        <h4>🎬 Cinéma/Séries</h4>
+        <p style="font-size: 14px;">Récits humains, psychologie des personnages - <strong>cohérent avec S</strong></p>
+    </div>
+</div>
+
+<h2 class="subsection-title">💪 Ce qui te motive</h2>
+
+<div class="info-box">
+    <p style="font-size: 17px; font-weight: 600; margin-bottom: 15px;">Tes 3 motivations principales :</p>
+    <ul style="font-size: 16px; line-height: 2; margin-left: 20px;">
+        <li><strong>1️⃣ Aider les autres</strong> → Profil SOCIAL pur</li>
+        <li><strong>2️⃣ Travailler en équipe</strong> → Dimension relationnelle</li>
+        <li><strong>3️⃣ Avoir de la stabilité</strong> → Profil CONVENTIONNEL (besoin de cadre et sécurité)</li>
+    </ul>
+</div>
+
+<div class="alert-box">
+    <div class="title">🎯 Analyse de Pascal</div>
+    <p style="font-size: 15px; line-height: 1.8;">
+        Anna, tes motivations sont <strong>100% cohérentes</strong> avec ton profil S-C. Tu cherches du sens (aider), du lien (équipe) et de la sécurité (stabilité). Les voies que tu explores répondent à ces 3 besoins. La partie suivante va détailler chaque métier pour t'aider à choisir.
+    </p>
+</div>
+
+<!-- ============================================ -->
+<!-- LES MÉTIERS -->
+<!-- ============================================ -->
+
+<h1 class="section-title" id="metiers">🎯 Les métiers qui te correspondent</h1>
+
+<!-- MÉTIER 1 : PSYCHOLOGUE CLINICIENNE -->
+<div class="metier-card prioritaire">
+    <div class="metier-header">
+        <div class="metier-title">👩‍⚕️ Psychologue Clinicienne</div>
+        <span class="coherence-badge coherence-haute">95% cohérence</span>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🔍 Pourquoi "clinicienne" et pas juste "psychologue" ?</h4>
+        <p>Le terme <strong>"clinicienne"</strong> désigne une spécialisation en <strong>psychologie clinique</strong>, qui est la branche de la psychologie centrée sur l'écoute, l'accompagnement thérapeutique et la prise en charge des personnes en souffrance psychique. C'est la spécialité qui correspond le plus à ton profil Social dominant (S=25).</p>
+        
+        <div class="highlight-box">
+            <strong>💡 La différence clé :</strong> Tous les psychologues cliniciens sont des psychologues, mais tous les psychologues ne sont pas cliniciens. Le psychologue clinicien se distingue par :
+            <ul>
+                <li>Une formation centrée sur la <strong>relation thérapeutique</strong> avec le patient</li>
+                <li>Un travail basé sur <strong>l'écoute et la parole</strong> (pas de prescriptions médicamenteuses)</li>
+                <li>Une approche qui considère l'<strong>histoire de vie</strong> du patient</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>👥 Le public ADULTE : une réponse à ta question</h4>
+        <p><strong>OUI, tu peux absolument travailler avec des adultes !</strong> C'est même le choix le plus courant. Voici les différents publics adultes possibles :</p>
+        
+        <div class="lieux-grid">
+            <div class="lieu-item">
+                <strong>🏥 Psychiatrie adulte</strong>
+                Patients hospitalisés pour dépression, troubles anxieux, psychoses...
+            </div>
+            <div class="lieu-item">
+                <strong>🧠 Addictologie</strong>
+                Accompagnement des adultes dépendants (alcool, drogues, jeux...)
+            </div>
+            <div class="lieu-item">
+                <strong>👴 Gériatrie / EHPAD</strong>
+                Personnes âgées, accompagnement Alzheimer, fin de vie
+            </div>
+            <div class="lieu-item">
+                <strong>🏢 Entreprise</strong>
+                Psychologue du travail, prévention burn-out, RPS
+            </div>
+            <div class="lieu-item">
+                <strong>⚖️ Milieu carcéral</strong>
+                Détenus adultes, accompagnement réinsertion
+            </div>
+            <div class="lieu-item">
+                <strong>🩺 Hôpital général</strong>
+                Cancérologie, soins palliatifs, traumatologie
+            </div>
+            <div class="lieu-item">
+                <strong>💼 Cabinet libéral</strong>
+                Consultations privées avec adultes
+            </div>
+            <div class="lieu-item">
+                <strong>🏠 CMP</strong>
+                Suivi ambulatoire d'adultes
+            </div>
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🎓 La formation : 5 ans d'études</h4>
+        <table class="info-table">
+            <tr>
+                <th>Niveau</th>
+                <th>Durée</th>
+                <th>Contenu</th>
+            </tr>
+            <tr>
+                <td><strong>Licence Psychologie</strong></td>
+                <td>3 ans</td>
+                <td>Bases : psychologie cognitive, développementale, sociale, statistiques</td>
+            </tr>
+            <tr>
+                <td><strong>Master Psychologie Clinique</strong></td>
+                <td>2 ans</td>
+                <td>Spécialisation clinique + stages (500h minimum)</td>
+            </tr>
+        </table>
+        <p style="font-size: 14px; margin-top: 10px;"><strong>💰 Coût :</strong> ~170€/an (droits universitaires) + CVEC</p>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🏛️ La fac de Clermont-Ferrand : quelle spécificité ?</h4>
+        <p>L'<strong>UFR Psychologie (PSSSE) de l'Université Clermont Auvergne</strong> a une spécificité importante :</p>
+        
+        <div class="highlight-box">
+            <strong>🔬 Orientation cognitive et comportementale</strong><br>
+            Le Master de Clermont (PICCS - Psychologie, Ingénierie du Comportement Clinique et Sociale) est adossé à un laboratoire de recherche reconnu (LAPSCO) et propose une approche <strong>cognitivo-comportementale</strong>, différente de l'approche psychanalytique dominante dans d'autres universités.
+        </div>
+        
+        <p style="margin-top: 15px;"><strong>Les 4 parcours du Master PICCS à Clermont :</strong></p>
+        <ul>
+            <li><strong>ACTIE</strong> : Approche Clinique des Troubles, des Inadaptations et de l'Exclusion → <em>le plus adapté pour toi</em></li>
+            <li><strong>VIDI</strong> : Violences et Discriminations</li>
+            <li><strong>PSIFORI</strong> : Formation, Orientation, Insertion</li>
+            <li><strong>RiSC</strong> : Risques et Sciences du Comportement</li>
+        </ul>
+        
+        <div class="warning-box">
+            <strong>⚠️ Point de vigilance :</strong> La fac de Clermont est réputée sélective et exigeante (notation stricte, QCM régressifs). C'est une formation scientifique solide, mais il faut s'y préparer. Moyenne requise pour le Master : 12-13/20 minimum en Licence.
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🗺️ Autres universités à considérer</h4>
+        <p>Si tu veux une approche plus psychanalytique ou d'autres options :</p>
+        <ul>
+            <li><strong>Lyon 2</strong> : Grande diversité de parcours, approche plurielle. <em>⚠️ Attention : très sélective (11 000 candidats pour ~400 places). Clermont est moins tendu (4 700 candidats pour 450 places).</em></li>
+            <li><strong>Grenoble</strong> : Bonne réputation, parcours neuropsychologie</li>
+            <li><strong>Bordeaux</strong> : Si mobilité envisageable</li>
+            <li><strong>Toulouse Jean-Jaurès</strong> : Approche plus psychodynamique</li>
+        </ul>
+    </div>
+    
+    <div class="metier-section">
+        <h4>💰 Salaire et débouchés</h4>
+        <table class="info-table">
+            <tr>
+                <th>Secteur</th>
+                <th>Salaire débutant</th>
+                <th>Après 10 ans</th>
+            </tr>
+            <tr>
+                <td>Fonction publique hospitalière</td>
+                <td>2 580 € brut/mois</td>
+                <td>4 000 € brut/mois</td>
+            </tr>
+            <tr>
+                <td>Libéral</td>
+                <td>Variable (50-70€/séance)</td>
+                <td>3 000 - 5 000 € net</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="conseil-pascal">
+        <h3>💬 Le conseil de Pascal</h3>
+        <p>Anna, la psychologie clinique est <strong>parfaitement alignée avec ton profil</strong>. Ton score Social élevé (25) et tes motivations (aider les autres, stabilité) correspondent exactement aux qualités attendues. Le travail avec les adultes est non seulement possible mais représente la majorité des postes ! La fac de Clermont est un excellent choix si tu es prête pour une formation scientifique exigeante. Si tu préfères une approche plus relationnelle et moins cognitive, regarde aussi Lyon 2.</p>
+    </div>
+</div>
+
+<!-- MÉTIER 2 : PSYCHOMOTRICIENNE -->
+<div class="metier-card prioritaire">
+    <div class="metier-header">
+        <div class="metier-title">🤸 Psychomotricienne</div>
+        <span class="coherence-badge coherence-haute">95% cohérence</span>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🔍 En quoi consiste ce métier ?</h4>
+        <p>Le/la psychomotricien(ne) est un <strong>professionnel paramédical</strong> qui rééduque les personnes ayant des difficultés dans la relation entre leur corps et leur esprit. C'est un métier qui allie le <strong>corps</strong> et le <strong>psychisme</strong> - parfait pour toi qui aimes la danse contemporaine !</p>
+        
+        <div class="highlight-box">
+            <strong>💡 La particularité :</strong> Contrairement au psychologue qui travaille par la parole, le psychomotricien utilise <strong>le corps comme outil thérapeutique</strong> : relaxation, expression corporelle, exercices de coordination, jeux, musicothérapie...
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>👥 Le public ADULTE : absolument possible !</h4>
+        <p><strong>Bonne nouvelle</strong> : le métier de psychomotricien s'exerce avec TOUS les âges, du nourrisson à la personne âgée. Voici les lieux où tu peux travailler avec des adultes :</p>
+        
+        <div class="lieux-grid">
+            <div class="lieu-item">
+                <strong>🧠 Psychiatrie adulte</strong>
+                Troubles anxieux, dépression, schizophrénie, troubles alimentaires
+            </div>
+            <div class="lieu-item">
+                <strong>👴 Gériatrie / EHPAD</strong>
+                Prévention des chutes, maintien de l'autonomie, Alzheimer
+            </div>
+            <div class="lieu-item">
+                <strong>🏥 Neurologie</strong>
+                Rééducation post-AVC, Parkinson, traumatismes crâniens
+            </div>
+            <div class="lieu-item">
+                <strong>🍷 Addictologie</strong>
+                Reconnexion au corps, gestion du stress
+            </div>
+            <div class="lieu-item">
+                <strong>♿ Handicap adulte</strong>
+                MAS, FAM, ESAT - adultes en situation de handicap
+            </div>
+            <div class="lieu-item">
+                <strong>💼 Cabinet libéral</strong>
+                Clientèle variée, adultes stressés, burn-out
+            </div>
+        </div>
+        
+        <div class="warning-box">
+            <strong>📊 À savoir :</strong> 50% des psychomotriciens travaillent en salariat (hôpitaux, institutions), 33% en libéral ou mixte. Le métier offre une grande diversité de publics !
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🎓 La formation : 3 ans après le bac</h4>
+        <p>Le <strong>Diplôme d'État de Psychomotricien</strong> se prépare en 3 ans dans un Institut de Formation en Psychomotricité (IFP).</p>
+        
+        <table class="info-table">
+            <tr>
+                <th>Accès</th>
+                <th>Institut proche</th>
+                <th>Coût annuel</th>
+            </tr>
+            <tr>
+                <td>Sur dossier Parcoursup + entretien</td>
+                <td><strong>ISRP Vichy</strong> (privé)</td>
+                <td>~8 000 - 9 500 €/an</td>
+            </tr>
+        </table>
+        
+        <p style="font-size: 14px; margin-top: 10px;"><strong>Contenu de la formation :</strong> Anatomie, physiologie, neurosciences, psychologie, techniques de relaxation, expression corporelle + <strong>stages obligatoires</strong> (1 400 heures sur 3 ans).</p>
+    </div>
+    
+    <div class="metier-section">
+        <h4>💰 Salaire et évolution</h4>
+        <table class="info-table">
+            <tr>
+                <th>Secteur</th>
+                <th>Débutant</th>
+                <th>Expérimenté</th>
+            </tr>
+            <tr>
+                <td>Fonction publique hospitalière</td>
+                <td>1 890 € brut/mois</td>
+                <td>2 800 € brut/mois</td>
+            </tr>
+            <tr>
+                <td>Libéral</td>
+                <td>2 000 € net/mois</td>
+                <td>3 000 - 3 500 € net/mois</td>
+            </tr>
+        </table>
+        
+        <p style="font-size: 14px; margin-top: 10px;"><strong>Évolutions possibles :</strong> Cadre de santé, formateur en institut, spécialisation (gériatrie, psychiatrie, autisme...).</p>
+    </div>
+    
+    <div class="conseil-pascal">
+        <h3>💬 Le conseil de Pascal</h3>
+        <p>Anna, ce métier est <strong>idéal pour toi</strong> car il combine ton profil Social (aide aux personnes) avec ta passion pour la danse et le mouvement ! Tu peux tout à fait travailler avec des adultes - c'est même un secteur en développement (gériatrie, psychiatrie). L'ISRP Vichy est proche de Clermont. Point d'attention : le coût de la formation (privée). Pense aux bourses et aux possibilités d'apprentissage à partir de la 2e année.</p>
+    </div>
+</div>
+
+<!-- MÉTIER 3 : GUIDE-CONFÉRENCIER -->
+<div class="metier-card secondaire">
+    <div class="metier-header">
+        <div class="metier-title">🏛️ Guide-Conférencier(ère)</div>
+        <span class="coherence-badge coherence-moyenne">75% cohérence</span>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🔍 En quoi consiste exactement ce métier ?</h4>
+        <p>Le guide-conférencier est un <strong>médiateur culturel</strong> qui fait découvrir le patrimoine (musées, monuments, quartiers historiques, expositions) à des visiteurs français et étrangers. C'est un métier passion qui allie <strong>culture, transmission et contact humain</strong>.</p>
+        
+        <div class="highlight-box">
+            <strong>💡 Ce qui le rend unique :</strong>
+            <ul>
+                <li>Profession <strong>réglementée</strong> : carte professionnelle obligatoire pour accéder aux musées et monuments historiques</li>
+                <li>Tu <strong>conçois et animes</strong> tes propres visites guidées</li>
+                <li>Tu travailles en <strong>plusieurs langues</strong> (anglais + autre langue recommandée)</li>
+                <li>Tu es au contact direct du public, tu partages ta passion</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>📍 Où et comment l'exercer ?</h4>
+        <div class="lieux-grid">
+            <div class="lieu-item">
+                <strong>🏛️ Musées</strong>
+                Musées nationaux, musées de France, expositions temporaires
+            </div>
+            <div class="lieu-item">
+                <strong>🏰 Monuments historiques</strong>
+                Châteaux, cathédrales, sites archéologiques
+            </div>
+            <div class="lieu-item">
+                <strong>🏙️ Offices de tourisme</strong>
+                Visites de villes, circuits patrimoniaux
+            </div>
+            <div class="lieu-item">
+                <strong>✈️ Tour-opérateurs</strong>
+                Accompagnement de groupes en voyage
+            </div>
+        </div>
+        
+        <p style="margin-top: 15px;"><strong>Statuts possibles :</strong></p>
+        <ul>
+            <li><strong>Indépendant</strong> (37%) : tu crées ton activité, démarches tes clients</li>
+            <li><strong>Salarié</strong> (36%) : contrats avec offices de tourisme, musées, agences</li>
+            <li><strong>Mixte</strong> (25%) : combinaison des deux</li>
+        </ul>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🎓 Formation requise</h4>
+        <table class="info-table">
+            <tr>
+                <th>Formation</th>
+                <th>Niveau</th>
+                <th>Durée</th>
+            </tr>
+            <tr>
+                <td><strong>Licence pro Guide-Conférencier</strong></td>
+                <td>Bac+3</td>
+                <td>1 an après Bac+2</td>
+            </tr>
+            <tr>
+                <td>Master + 3 UE spécifiques</td>
+                <td>Bac+5</td>
+                <td>2 ans + validation</td>
+            </tr>
+        </table>
+        
+        <p style="font-size: 14px; margin-top: 10px;"><strong>Universités proposant la Licence pro :</strong> Angers, Bordeaux, Lille, Lyon, Paris (Sorbonne, CNAM), Toulouse...</p>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🤔 Pourquoi ce métier te conviendrait ?</h4>
+        <ul>
+            <li>✅ Ton profil <strong>Social</strong> (S=25) : tu aimes le contact humain et la transmission</li>
+            <li>✅ Ton niveau en <strong>anglais</strong> (matière préférée) : indispensable dans ce métier</li>
+            <li>✅ Ton profil <strong>Artistique</strong> (A=17) : sensibilité à l'art et à la culture</li>
+            <li>⚠️ Attention : métier saisonnier, revenus irréguliers (36% gagnent moins d'un SMIC)</li>
+        </ul>
+    </div>
+    
+    <div class="conseil-pascal">
+        <h3>💬 Le conseil de Pascal</h3>
+        <p>Ce métier est intéressant si tu aimes vraiment l'histoire et le patrimoine. Ton anglais est un atout majeur ! Cependant, sois consciente que c'est un métier <strong>précaire et saisonnier</strong>. Il peut être un excellent complément d'activité ou une passion à développer en parallèle d'un métier plus stable. Si le tourisme t'attire, le métier de Responsable Développement Touristique (ci-dessous) offre plus de stabilité.</p>
+    </div>
+</div>
+
+<!-- MÉTIER 4 : RESPONSABLE DÉVELOPPEMENT TOURISTIQUE -->
+<div class="metier-card secondaire">
+    <div class="metier-header">
+        <div class="metier-title">🗺️ Responsable Développement Touristique</div>
+        <span class="coherence-badge coherence-moyenne">75% cohérence</span>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🔍 En quoi consiste exactement ce métier ?</h4>
+        <p>Le/la responsable développement touristique est le/la <strong>stratège</strong> qui dynamise l'attractivité d'un territoire. Tu travailles à valoriser les atouts d'une région, créer des offres touristiques et coordonner les acteurs locaux (élus, commerçants, associations...).</p>
+        
+        <div class="highlight-box">
+            <strong>💡 Concrètement, tu :</strong>
+            <ul>
+                <li>Analyses les tendances et besoins des touristes</li>
+                <li>Conçois des <strong>projets touristiques</strong> (circuits, événements, valorisation de sites)</li>
+                <li>Travailles avec les <strong>élus et partenaires locaux</strong></li>
+                <li>Mets en place une <strong>stratégie de communication</strong></li>
+                <li>Intègres les enjeux de <strong>tourisme durable et responsable</strong></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>📍 Où l'exercer ?</h4>
+        <ul>
+            <li><strong>Collectivités territoriales</strong> : Mairies, Conseils départementaux/régionaux</li>
+            <li><strong>Offices de tourisme</strong> et Comités départementaux/régionaux du tourisme</li>
+            <li><strong>Agences de développement économique</strong></li>
+            <li><strong>Parcs naturels régionaux</strong></li>
+            <li><strong>Entreprises privées</strong> du secteur touristique</li>
+        </ul>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🎓 Formation</h4>
+        <p><strong>BTS Tourisme</strong> (Bac+2) puis poursuite en :</p>
+        <ul>
+            <li>Licence pro Développement touristique</li>
+            <li>Master Tourisme / Aménagement du territoire (Bac+5)</li>
+        </ul>
+        
+        <p style="font-size: 14px; margin-top: 10px;"><strong>Formation accessible à Clermont :</strong> BTS Tourisme au Lycée La Fayette, puis poursuite possible.</p>
+    </div>
+    
+    <div class="metier-section">
+        <h4>💰 Salaire</h4>
+        <table class="info-table">
+            <tr>
+                <th>Niveau</th>
+                <th>Salaire</th>
+            </tr>
+            <tr>
+                <td>Débutant</td>
+                <td>2 000 - 2 500 € brut/mois</td>
+            </tr>
+            <tr>
+                <td>Confirmé</td>
+                <td>3 000 - 4 000 € brut/mois</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="conseil-pascal">
+        <h3>💬 Le conseil de Pascal</h3>
+        <p>Ce métier combine ton profil <strong>Entreprenant</strong> (E=17) et <strong>Conventionnel</strong> (C=18) avec le tourisme. Plus stable que guide-conférencier, il offre des perspectives d'évolution. L'enjeu du <strong>tourisme durable</strong> (RSE) est de plus en plus présent dans ce métier. Démarre par le BTS Tourisme pour tester le secteur, puis spécialise-toi.</p>
+    </div>
+</div>
+
+<!-- MÉTIER 5 : RESPONSABLE RSE -->
+<div class="metier-card exploration">
+    <div class="metier-header">
+        <div class="metier-title">🌱 Responsable RSE</div>
+        <span class="coherence-badge coherence-moyenne">60% cohérence</span>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🔍 En quoi consiste exactement ce métier ?</h4>
+        <p>Le/la Responsable RSE pilote la stratégie de <strong>développement durable</strong> d'une entreprise. Son rôle est de s'assurer que l'entreprise respecte l'environnement, traite bien ses employés et a un impact positif sur la société.</p>
+        
+        <div class="highlight-box">
+            <strong>💡 Concrètement, tu travailles sur 3 piliers :</strong>
+            <ul>
+                <li><strong>Environnemental</strong> : réduire l'empreinte carbone, gérer les déchets, favoriser l'éco-conception</li>
+                <li><strong>Social</strong> : bien-être des salariés, égalité, conditions de travail, droits humains</li>
+                <li><strong>Économique</strong> : achats responsables, éthique des affaires, gouvernance</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="metier-section">
+        <h4>📍 Où l'exercer ?</h4>
+        <ul>
+            <li><strong>Grandes entreprises</strong> (obligation légale de reporting RSE)</li>
+            <li><strong>PME/ETI</strong> engagées dans la transition écologique</li>
+            <li><strong>Cabinets de conseil</strong> spécialisés RSE/Développement durable</li>
+            <li><strong>ONG et associations</strong></li>
+            <li><strong>Collectivités territoriales</strong></li>
+        </ul>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🎓 Formation via École de Commerce (sans prépa)</h4>
+        <table class="info-table">
+            <tr>
+                <th>Voie d'accès</th>
+                <th>Durée</th>
+                <th>Exemples</th>
+            </tr>
+            <tr>
+                <td><strong>Bachelor post-bac</strong></td>
+                <td>3 ans</td>
+                <td>ESC Clermont Bachelor, Bachelors spécialisés RSE</td>
+            </tr>
+            <tr>
+                <td><strong>Licence + admission parallèle</strong></td>
+                <td>3+2 ans</td>
+                <td>Licence Éco-Gestion puis intégration en école</td>
+            </tr>
+            <tr>
+                <td><strong>BTS/BUT + admission parallèle</strong></td>
+                <td>2+3 ans</td>
+                <td>BTS Commerce puis école de commerce</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="metier-section">
+        <h4>🤔 Pourquoi ce métier pourrait te convenir ?</h4>
+        <ul>
+            <li>✅ Dimension <strong>sociale</strong> du métier (améliorer les conditions de travail)</li>
+            <li>✅ Métier qui a du <strong>sens</strong> (impact positif sur la société)</li>
+            <li>✅ Correspond à tes motivations : "aider les autres"</li>
+            <li>⚠️ Moins de contact direct avec les personnes qu'en psychologie</li>
+        </ul>
+    </div>
+    
+    <div class="metier-section">
+        <h4>💰 Salaire</h4>
+        <table class="info-table">
+            <tr>
+                <th>Niveau</th>
+                <th>Salaire annuel brut</th>
+            </tr>
+            <tr>
+                <td>Chargé de mission RSE (débutant)</td>
+                <td>35 000 - 45 000 €</td>
+            </tr>
+            <tr>
+                <td>Responsable RSE</td>
+                <td>45 000 - 60 000 €</td>
+            </tr>
+            <tr>
+                <td>Directeur RSE</td>
+                <td>70 000 - 100 000 €</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="conseil-pascal">
+        <h3>💬 Le conseil de Pascal</h3>
+        <p>Anna, ce métier est une <strong>alternative acceptable</strong> si tu veux aller en école de commerce tout en gardant une dimension "sens" et "aide aux autres". Il correspond à tes dimensions Entreprenante (E=17) et Conventionnelle (C=18). Cependant, c'est moins aligné avec ton profil Social dominant (S=25) que la psychologie ou la psychomotricité. Si tu choisis cette voie, privilégie la spécialisation "volet social de la RSE" (RH, conditions de travail, diversité).</p>
+    </div>
+</div>
+
+<!-- STAPS EN RÉSUMÉ -->
+<div class="formation-resume">
+    <h3>📚 Licence STAPS (en résumé)</h3>
+    <p style="font-size: 14px;"><strong>Cohérence profil :</strong> 70% | <strong>Durée :</strong> 3 ans | <strong>Lieu :</strong> UCA Clermont-Ferrand</p>
+    <p style="font-size: 14px; margin-top: 10px;">La licence STAPS peut mener à des métiers dans le sport adapté, la rééducation, ou l'animation sportive. C'est une option à considérer si tu veux combiner ta passion pour le sport/mouvement avec l'aide aux personnes. Cependant, tu as indiqué que ce n'était pas ta préférence prioritaire. Les débouchés en lien avec ton profil : éducateur sportif spécialisé, enseignant APA (Activité Physique Adaptée). <strong>⚠️ À noter :</strong> STAPS requiert un bon niveau sportif et en sciences du vivant (SVT). Ton score Réaliste (R=14) est correct mais n'est pas ton point fort, ce qui confirme que ce n'est pas ta voie prioritaire.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- EXPLORER D'AUTRES HORIZONS -->
+<!-- ============================================ -->
+
+<h1 class="section-title" id="secteurs">🎨 Explorer d'autres horizons</h1>
+
+<p style="margin-bottom: 25px;">Voici d'autres métiers dans ton secteur de cœur et des secteurs connexes qui pourraient t'intéresser :</p>
+
+<!-- SECTEUR 1 -->
+<div class="secteur-item">
+    <div class="secteur-header">👥 Social et Éducation (ton secteur de cœur)</div>
+    <div class="secteur-content">
+        <div class="metier-mini">
+            <h5>🎓 Éducateur(trice) Spécialisé(e)</h5>
+            <p><strong>Mission :</strong> Accompagner des personnes en difficulté sociale ou en situation de handicap.</p>
+            <p><strong>Formation :</strong> DEES (3 ans) - ITSRA Clermont | <strong>Salaire :</strong> 1 700 - 2 500 € brut/mois</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/educateur-specialise-educatrice-specialisee" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>👶 Éducateur(trice) de Jeunes Enfants</h5>
+            <p><strong>Mission :</strong> Favoriser l'éveil et le développement des enfants de 0 à 7 ans.</p>
+            <p><strong>Formation :</strong> DEEJE (3 ans) - ITSRA Clermont | <strong>Salaire :</strong> 1 600 - 2 300 € brut/mois</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/educateur-de-jeunes-enfants-educatrice-de-jeunes-enfants" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>🤝 Assistant(e) de Service Social</h5>
+            <p><strong>Mission :</strong> Aider les personnes en difficulté à trouver des solutions.</p>
+            <p><strong>Formation :</strong> DEASS (3 ans) - ITSRA Clermont | <strong>Salaire :</strong> 1 800 - 2 800 € brut/mois</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/assistant-de-service-social-assistante-de-service-social" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>🧘 Art-thérapeute</h5>
+            <p><strong>Mission :</strong> Utiliser la création artistique comme outil thérapeutique.</p>
+            <p><strong>Formation :</strong> DU ou Master Art-thérapie (après licence psycho ou arts)</p>
+            <a href="https://www.cidj.com/metiers/art-therapeute" target="_blank">→ En savoir plus sur CIDJ</a>
+        </div>
+    </div>
+</div>
+
+<!-- SECTEUR 2 -->
+<div class="secteur-item">
+    <div class="secteur-header">🏥 Santé (métiers paramédicaux)</div>
+    <div class="secteur-content">
+        <div class="metier-mini">
+            <h5>🗣️ Orthophoniste</h5>
+            <p><strong>Mission :</strong> Rééduquer les troubles du langage et de la communication.</p>
+            <p><strong>Formation :</strong> Certificat de Capacité (5 ans) - très sélectif | <strong>Salaire :</strong> 2 000 - 4 000 €</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/orthophoniste" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>🖐️ Ergothérapeute</h5>
+            <p><strong>Mission :</strong> Aider les personnes à retrouver leur autonomie dans les gestes du quotidien.</p>
+            <p><strong>Formation :</strong> DE Ergothérapie (3 ans) | <strong>Salaire :</strong> 1 800 - 2 500 € brut/mois</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/ergotherapeute" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+    </div>
+</div>
+
+<!-- SECTEUR 3 -->
+<div class="secteur-item">
+    <div class="secteur-header">🎭 Culture et Patrimoine</div>
+    <div class="secteur-content">
+        <div class="metier-mini">
+            <h5>🎨 Médiateur(trice) Culturel(le)</h5>
+            <p><strong>Mission :</strong> Faire le lien entre les œuvres et le public, animer des ateliers.</p>
+            <p><strong>Formation :</strong> Licence/Master Médiation culturelle | <strong>Salaire :</strong> 1 800 - 2 500 € brut/mois</p>
+            <a href="https://www.cidj.com/metiers/mediateur-culturel-mediatrice-culturelle" target="_blank">→ En savoir plus sur CIDJ</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>📚 Animateur(trice) du Patrimoine</h5>
+            <p><strong>Mission :</strong> Valoriser le patrimoine local, organiser des événements culturels.</p>
+            <p><strong>Formation :</strong> Master Patrimoine ou Médiation culturelle</p>
+            <a href="https://www.onisep.fr/ressources/univers-metier/metiers/animateur-animatrice-du-patrimoine" target="_blank">→ En savoir plus sur Onisep</a>
+        </div>
+    </div>
+</div>
+
+<!-- SECTEUR 4 -->
+<div class="secteur-item">
+    <div class="secteur-header">💼 Ressources Humaines (si école de commerce)</div>
+    <div class="secteur-content">
+        <div class="metier-mini">
+            <h5>👔 Chargé(e) de Recrutement</h5>
+            <p><strong>Mission :</strong> Identifier et sélectionner les meilleurs candidats pour l'entreprise.</p>
+            <p><strong>Lien avec ton profil :</strong> Écoute, analyse des personnes, contact humain</p>
+            <p><strong>Formation :</strong> Master RH, École de commerce | <strong>Salaire :</strong> 2 500 - 4 000 € brut/mois</p>
+            <a href="https://www.apec.fr/tous-nos-metiers/ressources-humaines/charge-de-recrutement.html" target="_blank">→ En savoir plus sur APEC</a>
+        </div>
+        
+        <div class="metier-mini">
+            <h5>🧑‍💼 Responsable Formation</h5>
+            <p><strong>Mission :</strong> Concevoir et piloter le plan de formation des salariés.</p>
+            <p><strong>Lien avec ton profil :</strong> Pédagogie, accompagnement, développement des personnes</p>
+            <p><strong>Formation :</strong> Master RH ou Ingénierie de formation | <strong>Salaire :</strong> 3 000 - 5 000 € brut/mois</p>
+            <a href="https://www.apec.fr/tous-nos-metiers/ressources-humaines/responsable-formation.html" target="_blank">→ En savoir plus sur APEC</a>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ -->
+<!-- PLAN D'ACTION PARCOURSUP -->
+<!-- ============================================ -->
+
+<h1 class="section-title" id="parcoursup">📅 Ton plan d'action Parcoursup 2026</h1>
+
+<div class="timeline">
+    <div class="timeline-item">
+        <div class="timeline-date">📍 Décembre 2025 - Janvier 2026</div>
+        <ul>
+            <li>Ouverture de Parcoursup le 18 décembre 2025</li>
+            <li>Finaliser ta réflexion sur les formations</li>
+            <li>Préparer tes arguments pour les lettres de motivation</li>
+            <li><strong>Participer aux JPO (voir tableau ci-dessous)</strong></li>
+        </ul>
+    </div>
+    
+    <div class="timeline-item">
+        <div class="timeline-date">📝 Janvier - Mars 2026</div>
+        <ul>
+            <li>Saisie des vœux du 15 janvier au 13 mars 2026</li>
+            <li>Rédiger tes "Projets de Formation Motivés"</li>
+            <li>Soigner la rubrique "Activités et centres d'intérêt"</li>
+        </ul>
+    </div>
+    
+    <div class="timeline-item">
+        <div class="timeline-date">✅ Avril - Mai 2026</div>
+        <ul>
+            <li>Confirmation des vœux avant le 2 avril 2026</li>
+            <li>Examens des dossiers par les formations</li>
+        </ul>
+    </div>
+    
+    <div class="timeline-item">
+        <div class="timeline-date">🎉 Juin - Juillet 2026</div>
+        <ul>
+            <li>Phase d'admission principale à partir du 5 juin 2026</li>
+            <li>Répondre aux propositions</li>
+        </ul>
+    </div>
+</div>
+
+<!-- TABLEAU DES JPO -->
+<h2 class="subsection-title">📅 Dates des Journées Portes Ouvertes 2026</h2>
+
+<table class="jpo-table">
+    <tr>
+        <th>Date</th>
+        <th>Établissement</th>
+        <th>Formations</th>
+        <th>Lien officiel</th>
+    </tr>
+    <tr class="confirme">
+        <td><strong>24 janvier 2026</strong><br>9h-16h</td>
+        <td>Lycée La Fayette</td>
+        <td>BTS Tourisme</td>
+        <td><a href="https://lycee-lafayette-clermont.fr" target="_blank">lycee-lafayette-clermont.fr</a></td>
+    </tr>
+    <tr class="confirme">
+        <td><strong>24 janvier 2026</strong></td>
+        <td>ISRP Vichy</td>
+        <td>Psychomotricité</td>
+        <td><a href="https://www.isrp.fr" target="_blank">www.isrp.fr</a></td>
+    </tr>
+    <tr class="confirme">
+        <td><strong>28 février 2026</strong><br>9h-16h</td>
+        <td>UCA Clermont-Ferrand</td>
+        <td>Licence Psychologie, STAPS</td>
+        <td><a href="https://www.uca.fr/jpo" target="_blank">www.uca.fr/jpo</a></td>
+    </tr>
+    <tr class="confirme">
+        <td><strong>14 mars 2026</strong></td>
+        <td>ISRP Vichy</td>
+        <td>Psychomotricité (2e date)</td>
+        <td><a href="https://www.isrp.fr" target="_blank">www.isrp.fr</a></td>
+    </tr>
+    <tr class="a-confirmer">
+        <td><em>À confirmer</em></td>
+        <td>ITSRA Clermont</td>
+        <td>Travail Social</td>
+        <td><a href="https://itsra.net" target="_blank">itsra.net</a></td>
+    </tr>
+</table>
+
+<!-- VŒUX RECOMMANDÉS -->
+<h2 class="subsection-title">🎯 Mes vœux recommandés pour toi</h2>
+
+<table class="info-table">
+    <tr>
+        <th>Priorité</th>
+        <th>Formation</th>
+        <th>Établissement</th>
+        <th>Pourquoi</th>
+    </tr>
+    <tr>
+        <td>⭐ 1</td>
+        <td>Licence Psychologie</td>
+        <td>UCA Clermont-Ferrand</td>
+        <td>95% cohérence - travail avec adultes possible</td>
+    </tr>
+    <tr>
+        <td>⭐ 2</td>
+        <td>DE Psychomotricien</td>
+        <td>ISRP Vichy</td>
+        <td>95% cohérence - ta passion danse + corps</td>
+    </tr>
+    <tr>
+        <td>⭐ 3</td>
+        <td>Licence Psychologie</td>
+        <td>Lyon 2 (si mobilité)</td>
+        <td>Diversité des approches - <em>très sélective</em></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>BTS Tourisme</td>
+        <td>Lycée La Fayette Clermont</td>
+        <td>Explorer le secteur tourisme</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Bachelor Commerce</td>
+        <td>ESC Clermont ou autre</td>
+        <td>Alternative école commerce sans prépa</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Licence STAPS</td>
+        <td>UCA Clermont</td>
+        <td>Option sport adapté (sécurité)</td>
+    </tr>
+</table>
+
+<!-- ============================================ -->
+<!-- ÉCLAIRAGE DU NEURO-PRATICIEN -->
+<!-- ============================================ -->
+
+<div class="neuro-box" id="neuro">
+    <h2>🧠 L'éclairage du neuro-praticien</h2>
+    <h3>Comprendre ton ressenti : "Je me sens perdue"</h3>
+    
+    <p style="font-size: 16px; line-height: 1.8; margin-bottom: 15px;">Anna, tu as exprimé te sentir <strong>perdue</strong> dans tes choix d'orientation. Ce sentiment est tout à fait normal et même <strong>sain</strong> : c'est le signal d'alerte de ton cerveau qui te dit "tu dois choisir une direction, et c'est important pour toi". Voici pourquoi :</p>
+    
+    <div class="neuro-subsection">
+        <h4 style="color: #4338CA; margin-bottom: 12px; font-size: 17px;">🔍 Pourquoi tu ressens ce sentiment ?</h4>
+        <ul style="font-size: 15px; line-height: 1.8;">
+            <li><strong>Paradoxe du choix :</strong> Tu as un profil riche (S-C-A-E équilibré) qui ouvre PLEIN de portes. Ton cerveau est submergé par les options. C'est épuisant mentalement.</li>
+            <li><strong>Peur de l'erreur :</strong> Ta dimension Conventionnelle (C=18) te fait chercher LA bonne décision, la voie sûre. Mais il n'y a pas qu'UNE seule bonne voie pour toi.</li>
+            <li><strong>Pression sociale :</strong> Terminale = pression Parcoursup + regard des autres. Ton cerveau produit du cortisol (hormone du stress). Normal.</li>
+        </ul>
+    </div>
+    
+    <div class="neuro-subsection" style="background: #ECFDF5; border-left-color: #10B981;">
+        <h4 style="color: #059669; margin-bottom: 10px; font-size: 17px;">✅ La bonne nouvelle : Tu n'es PAS perdue !</h4>
+        <p style="font-size: 15px; line-height: 1.8; margin: 0;">En réalité, tu as déjà <strong>beaucoup de clarté</strong> : tes aspirations (psychologie, psychomotricité, tourisme) sont toutes alignées avec ton profil S-C-A-E. Tu n'es pas perdue, tu es face à un <strong>choix entre plusieurs voies cohérentes</strong>. C'est différent ! Le problème n'est pas le manque de direction, c'est la <strong>richesse des possibles</strong>.</p>
+    </div>
+    
+    <h3 style="margin-top: 30px;">🛠️ 3 techniques pour transformer le sentiment d'être perdue en clarté d'action</h3>
+    
+    <div class="technique-grid">
+        <div class="technique-card">
+            <h5>1️⃣ Méthode des 3 colonnes</h5>
+            <p>Prends une feuille. 3 colonnes : Psychologie / Psychomotricité / Tourisme. Note ce qui t'attire et te freine pour chacune. Le cerveau adore structurer l'info. Ça réduit l'anxiété.</p>
+        </div>
+        
+        <div class="technique-card" style="border-top-color: #8B5CF6;">
+            <h5 style="color: #7C3AED;">2️⃣ Visualisation positive</h5>
+            <p>Ferme les yeux. Imagine-toi dans 5 ans dans chaque métier. Lequel te fait sourire ? Ton corps ne ment pas. Les neurosciences montrent que ton cerveau limbique sait déjà. Écoute-le.</p>
+        </div>
+        
+        <div class="technique-card" style="border-top-color: #10B981;">
+            <h5 style="color: #059669;">3️⃣ L'action dissipe le brouillard</h5>
+            <p>Ne reste pas dans la réflexion paralysante. Agis : va aux JPO, rencontre des pros, fais un stage. L'action libère de la dopamine. Le brouillard se lève quand tu bouges.</p>
+        </div>
+    </div>
+    
+    <div style="background: #FEF3C7; padding: 22px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #F59E0B;">
+        <h4 style="color: #B45309; margin-bottom: 12px; font-size: 17px;">💬 Message de Pascal</h4>
+        <p style="font-size: 15px; line-height: 1.8; font-style: italic; margin: 0;">"Anna, ton sentiment d'être perdue n'est pas un échec, c'est une étape. Tu es en train de grandir, de faire des choix d'adulte. C'est inconfortable, mais c'est normal. Dans 5 ans, tu regarderas en arrière et tu te diras : 'Heureusement que j'ai pris le temps de réfléchir'. Je serai là pour t'accompagner dans cette transition. <strong>Tu n'es pas perdue : tu es en train de te trouver.</strong>"</p>
+    </div>
+</div>
+
+</main>
+
+<!-- FOOTER PRINCIPAL -->
+<footer class="main-footer">
+    <h2>🌟 Un dernier mot pour toi, Anna</h2>
+    <p>
+        Ton profil Social dominant (S=25) est une vraie force ! Tu es faite pour les métiers où tu peux aider les autres, et ce n'est pas forcément avec les enfants. La psychologie clinicienne et la psychomotricité te permettent de travailler avec des adultes tout en gardant cette dimension d'aide et de contact humain qui te correspond.<br><br>
+        Ne te laisse pas influencer par ce qui semble "prestigieux" - ce qui compte, c'est <strong>TON épanouissement</strong>. Tu as toutes les qualités pour réussir dans les voies que tu envisages.<br><br>
+        <strong>N'hésite pas à me contacter si tu as des questions !</strong>
+    </p>
+    
+    <div class="footer-signature">
+        <div class="name">Pascal Tamin</div>
+        <div class="credentials">Coach d'Orientation<br>30 ans Éducation Nationale • Neuro-praticien • Psychopraticien • Coach de Vie</div>
+    </div>
+</footer>
+
+<!-- BANDEAU BAS -->
+<div class="bottom-banner">
+    Document confidentiel • Réf. DOC-2025-AC-001 • Généré le 01/12/2025 • © Pascal Tamin Coaching
+</div>
+
+</div>
+
+</body>
+</html>
